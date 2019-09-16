@@ -19,17 +19,3 @@ and
 Backpropagation
 
 We will repeat these steps as many times as we need until we decide that our system has reached the best set of weights, giving us the best possible outputs.
-
-The next two videos will focus on the feedforward process.
-
-You will notice that in these videos I use subscripts as well as superscript as a numeric notation for the weight matrix.
-
-For example:
-
-W_kW 
-k
-​	  is weight matrix kk
-\ W_{ij}^k W 
-ij
-k
-​	  is the ijij element of weight matrix kk
